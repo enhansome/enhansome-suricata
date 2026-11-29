@@ -162,10 +162,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-27T17:28:19Z",
-            "open_issues": 432,
+            "open_issues": 431,
             "owner": "influxdata",
             "repo": "telegraf",
-            "stars": 17924,
+            "stars": 17927,
             "topics": [
               "golang",
               "hacktoberfest",
@@ -980,7 +980,7 @@
             "open_issues": 3,
             "owner": "ThreatDefence",
             "repo": "agentic-attack-detections",
-            "stars": 811,
+            "stars": 839,
             "topics": [
               "agentic-ai",
               "ai-security",
@@ -1122,7 +1122,7 @@
             "id": 815329211,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T15:18:26Z",
+            "last_commit": "2026-11-29T17:32:26Z",
             "open_issues": 2,
             "owner": "julioliraup",
             "repo": "Antiphishing",
@@ -1770,7 +1770,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:29:17.856Z",
+    "last_updated": "2026-11-29T17:44:13.646Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to Suricata",
